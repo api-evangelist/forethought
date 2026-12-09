@@ -134,6 +134,12 @@ Postman and Open Collection request collections.
 - [Forethought Solve API](https://apis.io/collections/forethought/open-forethought-solve-api/)
 - [Forethought Triage API](https://apis.io/collections/forethought/open-forethought-triage-api/)
 
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Forethought Conversations Api Overlay](https://apis.io/overlays/forethought/forethought-conversations-api-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -175,22 +181,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://support.forethought.ai/hc/en-us)
 - [Pricing](https://forethought.ai/pricing)
 - [Blog](https://forethought.ai/resource-center)
+- [Security](https://forethought.ai/platform/security)
+- [Terms of service](https://forethought.ai/terms-and-conditions-for-website-visitors)
 - [GitHub](https://github.com/Forethought-Technologies)
+- [Status](https://status.forethought.ai/)
 
 ## API Evangelist rating
 
-**Kin Score 38.3** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 40.0** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
-| Contract quality | 64.3 |
+| Discoverability | 64.3 |
+| Contract quality | 72.0 |
 | Contract governance | 13.6 |
-| Operational transparency | 2.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 40.5 |
-| Access clarity | 34.2 |
+| Access clarity | 31.9 |
 
-**Agent readiness 19.2** — agent-aware
+**Agent readiness 25.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -200,7 +209,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | documented (partial credit) |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -213,8 +222,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 20.0** — AI & Biometrics
+**Regulatory alignment 14.5** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/forethought/](https://apis.io/providers/forethought/).
 
